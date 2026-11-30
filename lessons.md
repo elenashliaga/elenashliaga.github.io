@@ -33,9 +33,7 @@ More about my research and background is on the [about page](/about/).
 
 ## Book a lesson
 
-Book your first lesson **with a 30% discount** through my tutor page:
-
-<a class="lesson-cta" href="https://preply.com/en/?pref=MzUyOTM5OTE=&id=1796025558.907671&ep=w2">Book a trial physics lesson (30% off)</a>
+Book your first lesson **with a 30% discount** through my tutor page: [link](https://preply.com/en/?pref=MzUyOTM5OTE=&id=1796025558.907671&ep=w2)
 
 Or open my tutor profile directly: [Elena S., Physics tutor on Preply](https://preply.in/ELENA6EN44281942102).
 
