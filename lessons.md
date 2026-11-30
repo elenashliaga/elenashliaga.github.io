@@ -35,6 +35,6 @@ More about my research and background is on the [about page](/about/).
 
 Go straight to my tutor profile and book a lesson there: [Elena S., Physics tutor on Preply](https://preply.in/ELENA6EN44281942102).
 
-If you are new to Preply, you can get **30% off your first lesson** through my referral link — the discount works for a lesson with me or with any tutor: [link](https://preply.com/en/?pref=MzUyOTM5OTE=&id=1796025558.907671&ep=w2). After signing up, just search for my profile to book with me.
+If you are new to Preply, you can get **30% off your first lesson** through my referral [link](https://preply.com/en/?pref=MzUyOTM5OTE=&id=1796025558.907671&ep=w2) — the discount works for a lesson with me or with any tutor. After signing up, just search for my profile to book with me.
 
 Lessons run in the Preply classroom with an interactive whiteboard, and scheduling is flexible across time zones.
