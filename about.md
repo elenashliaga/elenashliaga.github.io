@@ -49,3 +49,7 @@ I publish one article per week:
 
 - Email: [elena.shliaga@gmail.com](mailto:elena.shliaga@gmail.com)
 - GitHub: [github.com/elenashliaga](https://github.com/elenashliaga)
+
+## Physics lessons
+
+I also teach physics one-to-one online (IB, A-Level, AP Physics 1, Russian EGE, mechanics and electromagnetism). If you are looking for a tutor — see the [lessons page](/lessons/): the first lesson comes with a 30% discount.

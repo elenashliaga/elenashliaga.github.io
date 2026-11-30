@@ -116,6 +116,19 @@ main.container { padding-top: 2.2rem; padding-bottom: 3rem; min-height: 60vh; }
 .post-meta { color: var(--muted); font-size: 0.92rem; margin-top: 0; }
 .post-footer { margin-top: 2.5rem; border-top: 1px solid var(--border); padding-top: 1rem; }
 
+/* Lessons page CTA */
+a.lesson-cta {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--bg);
+  padding: 0.75rem 1.4rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0.5rem 0 1rem;
+}
+a.lesson-cta:hover { opacity: 0.9; text-decoration: none; }
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
