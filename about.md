@@ -8,7 +8,7 @@ I am Elena Shliaga, a physicist working on edge-emitting semiconductor lasers.
 
 ## Where I am now
 
-Since 2022 I have been a research physicist at the Alferov University (Saint Petersburg, Russia), working in a joint project with the laser-diode company [VI Systems GmbH](https://v-i-systems.com/) (Berlin) on edge-emitting semiconductor lasers: lasing thresholds, emission spectra, mode competition and stability, and fiber coupling of laser emission.
+Since 2022 I have been a research physicist at the Alferov University (Saint Petersburg, Russia), working on edge-emitting semiconductor lasers: lasing thresholds, emission spectra, mode competition and stability, and fiber coupling of laser emission.
 
 ## Research interests
 
