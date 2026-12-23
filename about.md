@@ -6,8 +6,6 @@ permalink: /about/
 
 I am Elena Shliaga, a physicist working on edge-emitting semiconductor lasers.
 
-## Beyond research
-
 My path combines physics with communication. I worked as a technical writer for software and infrastructure projects — documentation, tutorials, and explanations for engineers — and I taught physics, helping students build understanding step by step rather than memorize formulas.
 
 ## Research interests
