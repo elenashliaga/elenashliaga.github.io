@@ -6,10 +6,6 @@ permalink: /about/
 
 I am Elena Shliaga, a physicist working on edge-emitting semiconductor lasers.
 
-## Where I am now
-
-Since 2022 I have been a research physicist at the Alferov University (Saint Petersburg, Russia), working on edge-emitting semiconductor lasers: lasing thresholds, emission spectra, mode competition and stability, and fiber coupling of laser emission.
-
 ## Research interests
 
 - Semiconductor lasers: resonators, thresholds, mode structure, DBR and DFB gratings
