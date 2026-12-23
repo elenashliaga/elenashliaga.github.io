@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I am Elena Shliaga, a physicist working on edge-emitting semiconductor lasers. On this blog I write about the physics behind my work — semiconductor lasers, photonics of multilayer structures, and computational electromagnetics — and about research papers worth reading, in plain, careful English.
+I am Elena Shliaga, a physicist working on edge-emitting semiconductor lasers.
 
 ## Where I am now
 
@@ -36,14 +36,6 @@ Since 2022 I have been a research physicist at the Alferov University (Saint Pet
 
 [Download my CV (PDF)]({{ '/assets/cv.pdf' | relative_url }})
 -->
-
-## About this blog
-
-I publish one article per week:
-
-- **Photonics and lasers** — how lasers actually work, as textbook physics retold clearly
-- **Computational electromagnetics, with open code** — how light is simulated on a grid: frequency-domain Maxwell solvers, perfectly matched layers, optical modes, built around my open-source library [maxwellfdfd-python](https://github.com/elenashliaga/maxwellfdfd-python)
-- **Paper digests** — careful summaries of research papers I found worth reading
 
 ## Contact
 

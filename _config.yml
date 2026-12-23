@@ -3,10 +3,10 @@ title: Elena Shliaga
 author: Elena Shliaga
 email: elena.shliaga@gmail.com
 description: >-
-  A laser physicist traps light for a living and explains one physics idea a week:
-  semiconductor lasers, photonics of multilayer structures, and computational
-  electromagnetics with open code — from first principles, plus research papers
-  worth reading.
+  Elena Shliaga — physicist working on edge-emitting semiconductor lasers:
+  lasing thresholds, mode structure, DBR and DFB gratings, photonics of
+  multilayer structures, and computational electromagnetics. Author of the
+  open-source FDFD solver maxwellfdfd-python.
 url: "https://elenashliaga.github.io"
 lang: en
 timezone: Europe/Moscow
